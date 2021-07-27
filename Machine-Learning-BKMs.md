@@ -86,6 +86,8 @@ import pandas as pd
 
 ![describe_dataframe](https://media.geeksforgeeks.org/wp-content/uploads/Screenshot-from-2018-09-30-16-02-22.png)
 
+Source: 
+(https://www.geeksforgeeks.org/python-pandas-dataframe-describe-method/)
 
 [DataFrames Documentation](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html)
 
